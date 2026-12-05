@@ -198,3 +198,35 @@ document.querySelectorAll("[data-calc]").forEach(button => {
         calcDisplay.value = expression;
     });
 });
+
+// GOOGLE SHEETS CONTACT FORM
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        const status = document.getElementById("form-status");
+        const submitButton = contactForm.querySelector('button[type="submit"]');
+
+        status.textContent = "Sending your enquiry...";
+        submitButton.disabled = true;
+
+        const formData = new FormData(contactForm);
+
+        try {
+            await fetch("https://script.google.com/macros/s/AKfycbw6YtVig9OBS0X9IoEvWcAmW5DKJTm2_mYLLStA1pmHqrk2MhHHlTx1Hj_qTCD1CwIV/exec", {
+                method: "POST",
+                body: new URLSearchParams(formData)
+            });
+
+            status.textContent = "Your enquiry has been submitted! Thank you.";
+            contactForm.reset();
+
+        } catch (error) {
+            status.textContent = "Something went wrong. Please try again.";
+        } finally {
+            submitButton.disabled = false;
+        }
+    });
+}

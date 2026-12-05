@@ -371,21 +371,44 @@
                     Send a message.
                 </p>
 
-                <form
-                    id="contact-form"
-                    class="contact-form"
-                    action="https://formsubmit.co/aakarsaanand3@gmail.com"
-                    method="POST"
-                >
-                    <input type="text" id="name" name="name" placeholder="Your name" required>
-                    <input type="email" id="email" name="email" placeholder="Your email" required>
-                    <textarea id="message" name="message" placeholder="Tell me about your idea..." required></textarea>
+                <form id="contact-form" class="contact-form">
+    <input type="text" id="name" name="name"
+        placeholder="Your name" maxlength="80" required>
 
-                    <input type="hidden" name="_subject" value="New Aakars.dev Website Enquiry">
+    <input type="email" id="email" name="email"
+        placeholder="Your email" maxlength="120" required>
 
-                    <button type="submit" class="button primary-button">Send Message ↗</button>
-                    <p id="form-status"></p>
-                </form>
+    <select id="project" name="project" required>
+        <option value="">Choose project type</option>
+        <option value="Website Design">Website Design</option>
+        <option value="Website Development">Website Development</option>
+        <option value="Portfolio Website">Portfolio Website</option>
+        <option value="Other">Other</option>
+    </select>
+
+    <select id="budget" name="budget">
+        <option value="">Select budget (optional)</option>
+        <option value="Under ₹1,000">Under ₹1,000</option>
+        <option value="₹1,000–₹5,000">₹1,000–₹5,000</option>
+        <option value="₹5,000–₹10,000">₹5,000–₹10,000</option>
+        <option value="Not decided">Not decided</option>
+    </select>
+
+    <textarea id="message" name="message"
+        placeholder="Tell me about your idea..."
+        maxlength="2000" required></textarea>
+
+    <label>
+        <input type="checkbox" name="consent" value="yes" required>
+        I agree that my details may be stored to respond to my enquiry.
+    </label>
+
+    <button type="submit" class="button primary-button">
+        Send Message ↗
+    </button>
+
+    <p id="form-status" role="status" aria-live="polite"></p>
+</form>
             </div>
         </section>
 
