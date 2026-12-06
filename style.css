@@ -1066,3 +1066,37 @@ footer p, footer small {
     background: #10172d;
     color: #ffffff;
 }
+
+/* FINAL AURORA DROPDOWN OVERRIDE */
+
+.contact-form select#project,
+.contact-form select#budget {
+    display: block !important;
+    width: 100% !important;
+    min-height: 54px !important;
+    padding: 14px 18px !important;
+
+    background-color: #111b35 !important;
+    color: #ffffff !important;
+
+    border: 1px solid rgba(56, 217, 255, 0.4) !important;
+    border-radius: 12px !important;
+
+    font-family: inherit !important;
+    font-size: 15px !important;
+
+    color-scheme: dark;
+    cursor: pointer;
+}
+
+.contact-form select#project:focus,
+.contact-form select#budget:focus {
+    border-color: #38d9ff !important;
+    box-shadow: 0 0 18px rgba(56, 217, 255, 0.25) !important;
+    outline: none !important;
+}
+
+.contact-form select option {
+    background-color: #111b35;
+    color: #ffffff;
+}
