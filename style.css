@@ -1039,3 +1039,30 @@ footer p, footer small {
         transition-duration: .01ms !important;
     }
 }
+
+/* AURORA CONTACT FORM DROPDOWNS */
+
+.contact-form select {
+    width: 100%;
+    padding: 15px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.85);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+    color-scheme: dark;
+}
+
+.contact-form select:focus {
+    border-color: #38d9ff;
+    box-shadow: 0 0 15px rgba(56, 217, 255, 0.2);
+}
+
+.contact-form select option {
+    background: #10172d;
+    color: #ffffff;
+}
